@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@keyframes hypnotic-spin-cw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hypnotic-spin-ccw {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes hypnotic-breathe {
+  0%,
+  100% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes loader-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+.hypnotic-cw-slow {
+  animation: hypnotic-spin-cw 11s linear infinite;
+}
+
+.hypnotic-ccw-med {
+  animation: hypnotic-spin-ccw 6.5s linear infinite;
+}
+
+.hypnotic-cw-fast {
+  animation: hypnotic-spin-cw 3.6s linear infinite;
+}
+
+.hypnotic-ccw-rapid {
+  animation: hypnotic-spin-ccw 2.4s linear infinite;
+}
+
+.hypnotic-pulse {
+  animation: hypnotic-breathe 2.2s ease-in-out infinite;
+}
+
+.loader-bar-shimmer {
+  animation: loader-shimmer 1.6s ease-in-out infinite;
+}

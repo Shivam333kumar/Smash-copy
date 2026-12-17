@@ -1,0 +1,86 @@
+{
+  "schema": [
+    {
+      "name": "startingIntegrity",
+      "type": "number",
+      "label": "Aegis Integrity Shields",
+      "default": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "name": "startingCharges",
+      "type": "number",
+      "label": "Starting Pulse Charges",
+      "default": 12,
+      "min": 6,
+      "max": 25,
+      "step": 1
+    },
+    {
+      "name": "chargeNodeRefill",
+      "type": "number",
+      "label": "Charge Node Refill",
+      "default": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "name": "angularSpeedDeg",
+      "type": "number",
+      "label": "Ring Rotation Speed (deg/s)",
+      "default": 280,
+      "min": 180,
+      "max": 420,
+      "step": 10
+    },
+    {
+      "name": "baseScrollSpeed",
+      "type": "number",
+      "label": "Base Scroll Speed",
+      "default": 230,
+      "min": 140,
+      "max": 380,
+      "step": 10
+    },
+    {
+      "name": "orbitRadius",
+      "type": "number",
+      "label": "Astrolabe Orbit Radius",
+      "default": 102,
+      "min": 80,
+      "max": 136,
+      "step": 2
+    },
+    {
+      "name": "phaseFlipCooldown",
+      "type": "number",
+      "label": "Phase Flip Cooldown (s)",
+      "default": 1.2,
+      "min": 0.4,
+      "max": 2.4,
+      "step": 0.1
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.25,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "startingIntegrity": 3,
+    "startingCharges": 12,
+    "chargeNodeRefill": 3,
+    "angularSpeedDeg": 280,
+    "baseScrollSpeed": 230,
+    "orbitRadius": 102,
+    "phaseFlipCooldown": 1.2,
+    "defaultMusicVolume": 0.25
+  }
+}
